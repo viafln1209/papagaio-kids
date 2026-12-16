@@ -1,0 +1,4 @@
+/play/audio/*
+  Cache-Control: public, max-age=31536000, immutable
+/play/sw.js
+  Cache-Control: no-cache
