@@ -6,11 +6,11 @@
    - papagaio-core-<версия> — игра, шрифты, значки; при новой версии старый удаляется;
    - papagaio-audio-v2 — звуковые пакеты (аудиоспрайт: много mp3 подряд в одном файле); имя файла = отпечаток содержимого,
      поэтому пакет не меняется и хранится между версиями; пакеты, которых больше нет в игре, удаляются. */
-const VERSION = "3e4cc36b23";
+const VERSION = "4350a97aa6";
 const CORE = 'papagaio-core-' + VERSION;
 const AUDIO = 'papagaio-audio-v2';
 const FILES = ["index.html", "manifest.webmanifest", "fonts/caveat-cyrillic-ext.woff2", "fonts/caveat-cyrillic.woff2", "fonts/caveat-latin-ext.woff2", "fonts/caveat-latin.woff2", "fonts/fonts.css", "fonts/fredoka-latin-ext.woff2", "fonts/fredoka-latin.woff2", "fonts/nunito-cyrillic-ext.woff2", "fonts/nunito-cyrillic.woff2", "fonts/nunito-latin-ext.woff2", "fonts/nunito-latin.woff2", "icons/apple-touch-icon.png", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable.svg", "icons/icon.svg", "icons/maskable-192.png", "icons/maskable-512.png"];
-const PACKS = ["2f2755fbbcd1.mp3", "b98cb7090dc8.mp3", "1cd20248e533.mp3", "d0efea60d367.mp3", "2d71b2922d86.mp3", "d7b37df8b9da.mp3", "4aeb987aa925.mp3", "0048ff7e9a19.mp3", "6aa62d0d2d44.mp3", "6719241b7521.mp3", "cecfbadbd656.mp3", "c38992facffc.mp3", "0fd4a3c7046b.mp3", "cabad668a705.mp3"];   // имена звуковых пакетов этой версии
+const PACKS = ["2f2755fbbcd1.mp3", "8708d66a4a7b.mp3", "1cd20248e533.mp3", "d0efea60d367.mp3", "2d71b2922d86.mp3", "d7b37df8b9da.mp3", "4aeb987aa925.mp3", "0048ff7e9a19.mp3", "d44b6b00eb57.mp3", "6719241b7521.mp3", "cecfbadbd656.mp3", "c38992facffc.mp3", "0fd4a3c7046b.mp3", "cabad668a705.mp3"];   // имена звуковых пакетов этой версии
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CORE).then(c => c.addAll(FILES)));
